@@ -6,7 +6,7 @@ from pathlib import Path
 
 #site settings
 st.set_page_config(page_title="Crypto Dashboard", layout="wide")
-st.title("📈 Crypto Market Dashboard")
+st.title("Crypto Market Dashboard")
 
 #database connection
 base_dir = Path(__file__).resolve().parent.parent
